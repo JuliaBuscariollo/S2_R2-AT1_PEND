@@ -1,10 +1,6 @@
-let nomeCompleto = document.getElementById("NomeCompleto");
-let btnEnviar = document.querySelector("#btnEnviar");
-let mensagem = document.getElementById("mensagem");
+let texto = document.getElementById("texto");
+let botao = document.getElementById("botao");
 
-btnEnviar.addEventListener ("click", () => {
-
-    let nomeEnviado = nomeCompleto.value
-
-    mensagem.innerHTML = `Olá, ${nomeEnviado}! Seja bem vindo(a).`;
+botao.addEventListener("click", function() {
+    texto.innerText = "A magica aconteceu!";
 });
