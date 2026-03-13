@@ -3,62 +3,63 @@
 
 <head>
     <meta charset="UTF-8">
-    <title> Pagina da Julia</title>
+    <title>Lista da Julia</title>
 
     <style>
-        .navbar-brand {
-            font-size: 28px;
-            font-weight: bold;
-            color: rgb(124, 1, 152);
-            text-decoration: none;
+        h2 {
+            color: rgb(83, 0, 109);
         }
 
         body {
             font-family: Arial;
-            background-color: hsl(302, 68%, 93%);
+            background: #f7d6ff;
             text-align: center;
-            margin-top: 100px;
+            margin-top: 50px;
         }
 
-        .container {
-            background: white;
-            padding: 80px;
+        input {
+            padding: 8px;
             width: 200px;
-            margin: 3rem auto auto auto;
             border-radius: 10px;
-            box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+            border-color: #5a006e;
         }
 
         button {
-            padding: 10px 15px;
+            padding: 8px;
+            background: rgb(255, 255, 255);
+            color: rgb(66, 1, 91);
             border: none;
-            background: #59007c;
-            color: white;
-            border-radius: 5px;
             cursor: pointer;
+            border-radius: 10px;
         }
 
-        button:hover {
-            background: #bf8fe5;
+        ul {
+            list-style: none;
+            margin-top: 20px;
+        }
+
+        li {
+            background: #ffffff;
+            margin: 5px;
+            padding: 8px;
+            border-radius: 10px;
         }
     </style>
+
 </head>
 
 <body>
-    <header>
-        <nav class="navbar navbar-expand-md navbar-light shadow-sm">
-            <div class="container-fluid">
 
-                <a href="#" class="navbar-brand"> Pagina da Julia</a>
+    <h2>Lista da Julia</h2>
 
-                <div class="container">
-                    <p id="texto">Clique no botao para a magica acontecer.</p>
+    <input type="text" id="textoItem" placeholder="Digite um item">
 
-                    <button id="botao">Blimmm 🌟</button>
-                </div>
+    <button id="btnAdicionar">Adicionar</button>
 
-                <script src="script.js"></script>
-    </header>
+    <ul id="lista"></ul>
+
+    <script src="script.js"></script>
+
 </body>
 
 </html>

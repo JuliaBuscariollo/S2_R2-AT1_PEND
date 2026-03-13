@@ -1,6 +1,22 @@
-let texto = document.getElementById("texto");
-let botao = document.getElementById("botao");
+let input = document.getElementById("textoItem");
+let botao = document.getElementById("btnAdicionar");
+let lista = document.getElementById("lista");
 
-botao.addEventListener("click", function() {
-    texto.innerText = "A magica aconteceu!";
+botao.addEventListener("click", function(){
+
+    let texto = input.value;
+
+    if(texto === ""){
+        alert("Digite um item");
+        return;
+    }
+
+    let novoItem = document.createElement("li");
+
+    novoItem.textContent = texto;
+
+    lista.appendChild(novoItem);
+
+    input.value = "";
+
 });
