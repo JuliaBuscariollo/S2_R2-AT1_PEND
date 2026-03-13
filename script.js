@@ -1,22 +1,39 @@
-let input = document.getElementById("textoItem");
-let botao = document.getElementById("btnAdicionar");
-let lista = document.getElementById("lista");
+// Pegando os elementos do HTML
+let inputTarefa = document.getElementById("inputTarefa");
+let btnAdicionar = document.getElementById("btnAdicionar");
+let listaTarefas = document.getElementById("listaTarefas");
+let mensagem = document.getElementById("mensagem");
 
-botao.addEventListener("click", function(){
+// Evento ao clicar no botão
+btnAdicionar.addEventListener("click", function () {
 
-    let texto = input.value;
+    let textoTarefa = inputTarefa.value;
 
-    if(texto === ""){
-        alert("Digite um item");
+    // Verificar se está vazio
+    if (textoTarefa === "") {
+
+        mensagem.innerText = "Presta Atenção! Você deixou aqui em branco";
+        mensagem.className = "text-danger fw-bold";
+
         return;
     }
 
-    let novoItem = document.createElement("li");
+    // Criar elemento <li>
+    let novaTarefa = document.createElement("li");
 
-    novoItem.textContent = texto;
 
-    lista.appendChild(novoItem);
+    novaTarefa.innerText = textoTarefa;
 
-    input.value = "";
+    // Adicionar classe do bootstrap
+    novaTarefa.className = "list-group-item";
+
+    
+    listaTarefas.appendChild(novaTarefa);
+
+    // Limpar input
+    inputTarefa.value = "";
+
+    mensagem.innerText = "Meu deus! Mais uma tarefa pra Ju?";
+    mensagem.className = "text-success fw-bold";
 
 });
